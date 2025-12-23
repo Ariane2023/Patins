@@ -2,6 +2,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  
 }
 
 :root {
@@ -26,6 +27,12 @@
 
 html, button {
   font: 500 1rem/1.5 var(--ff-base);
+}
+
+body, html {
+  width: 100%;
+  overflow-x: hidden; /* Corta qualquer coisa que tente sair pela lateral */
+  position: relative;
 }
 
 h1, h2 {
