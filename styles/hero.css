@@ -33,7 +33,6 @@
 
     animation: slideUp 5s 2s infinite ease;
   }
-
   /*buttons*/
   & .buttons {
     display: flex;
@@ -95,6 +94,12 @@
       ;
     }
   }
+
+  &.js-buy-button.is-clicked {
+  transform: scale(0.9);
+  transition: transform 0.2s ease;
+  }
+
   
   /*patins*/
   & > .patins-container {
