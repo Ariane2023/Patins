@@ -1,11 +1,11 @@
-# 🛼 Snitap Patins - Mobile First Project
+# Snitap Patins - Mobile First Project
 <img width="1319" height="622" alt="image" src="https://github.com/user-attachments/assets/be7da1b4-6659-41f6-b941-5e428aba47f7" />
 
 ## 🚀 Sobre o Projeto O Snitap é uma landing page moderna e vibrante para uma marca de patins. Este projeto foi um desafio pessoal de refatoração e evolução, onde transformei um design originalmente desktop em uma experiência Mobile First totalmente responsiva, fluida e interativa.
 
 A aplicação foca em uma estética visual forte, utilizando animações estratégicas para guiar o olhar do usuário e reforçar a identidade da marca.
 
-###🛠️ Tecnologias Utilizadas
+### 🛠️ Tecnologias Utilizadas
 
 HTML5 Semântico: Estrutura focada em acessibilidade e SEO.
 
