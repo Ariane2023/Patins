@@ -1,12 +1,12 @@
 .hero {
   width: 100%;
-  max-width: 80rem;
+  max-width: 50rem;
   padding: 2.5rem 2rem;
   display: block;
   align-items: center;
   justify-content: center;
   overflow: hidden;
-
+  
   & h1 div {
     display: inline-block; /*Para não quebrar em linha, fica em linha e aceita as propriedades block*/
     overflow: hidden;
@@ -43,21 +43,42 @@
       display: flex;
       align-items: center;
       gap: .75rem;
-
+      
       border-radius: 5rem;
 
       transition: scale 350ms;
+            
+      & a {
+        padding: 1rem 1.5rem;
+        background-color: var(--snitap-sun);
+
+        justify-content: center;
+        
+        & img {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        }
+      }
 
       &.buy {
-        padding: 1.5rem 3rem;
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        flex-wrap: nowrap;
         background-color: var(--snitap-sun);
+        width: 17rem;
+        /*width: fit-content;/* Remove margens padrão do <p> */
+                  
+        white-space: nowrap;/* Impede que o texto seja espremido se não houver espaço suficiente*/
+        flex-shrink: 0;
       }
 
       &.play span {
         padding: 1.5rem;
         border-radius: 50%;
-        background-color: white;
         display: flex;
+        background-color: white;
       }  
 
       &:hover {
@@ -100,8 +121,6 @@
       width: 70%;
       top: 2%;
       
-     
-
       transform: translateX(200%);
       animation: slideIn 3s 200ms ease  forwards;
     }
@@ -132,7 +151,9 @@
     }
   }
 
-  
+  .mobile-none{
+    display: none;
+  }
 }
 
 @keyframes slideIn {
@@ -211,19 +232,25 @@
     transform: translateY(-15rem);
   }
 }
-/*@media (min-width: 80rem) {
+@media (min-width: 80rem) {
   .hero {
-    max-width: 50rem;
+    max-width: 80rem;
     width: 100%;
-    padding: 1.5rem 1rem;
+    padding: 2.5rem 2rem;
     margin-inline: auto;
     display: flex;
     align-items: center;
     justify-content: space-between;
     overflow: hidden;
+    .desktop-only{
+    display: none;
+    }
+    .mobile-none{
+    display: block;
+    }
 
     /*patins*/
-    /*& > div:nth-child(2) {
+    & > div:nth-child(3) {
       display: block;
       width: 100%;
       max-width: 30.5rem;
@@ -241,7 +268,7 @@
       }
 
       & img[src*="Ellipse"] {
-        width: 94%;
+        width: 99%;
         top: 3%;
         left: 3%;
 
@@ -275,6 +302,62 @@
       }
   
     }
+
+    /*buttons*/
+    & .buttons {
+      display: flex;
+      gap: 2rem;
+      margin-top: 3rem;
+      & .button img {
+        width: 2rem;
+      }
+      & .button {
+        display: flex;
+        align-items: center;
+        gap: .75rem;
+        white-space: nowrap;
+
+        cursor: pointer;
+      
+        &.buy {
+          display: flex;            /* Transforma em flex */
+          flex-direction: row;      /* Garante que fiquem lado a lado */
+          align-items: center;      /* Alinha verticalmente ao centro */
+          justify-content: center;  /* Centraliza o conteúdo horizontalmente */
+          gap: 0.75rem;             /* Espaço entre o ícone e o texto */
+      
+          padding: 1.5rem 2rem;
+          background-color: var(--snitap-sun);
+          border-radius: 5rem;      /* Garante o formato arredondado */
+          text-decoration: none;    /* Remove underline se for um link <a> */
+          color: black;             /* Cor do texto */
+          white-space: nowrap;      /* EVITA que o texto quebre linha */
+        }
+
+        &.play span {
+          padding: 1.5rem ;
+          border-radius: 50%;
+          background-color: white;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          white-space: nowrap;
+          flex-direction: row;
+        }  
+
+        &:hover {
+          scale: 1.1;
+        }
+      }
+      & .shadow {
+      box-shadow: 
+      0 2px 5px rgb(0 0 0 / .1),
+      0 9px 9px rgb(0 0 0 / .09),
+      0 20px 12px rgb(0 0 0 / .05),
+      0 36px 15px rgb(0 0 0 / .01)
+      ;
+      }
+    }
   }
 
-}*/
+}

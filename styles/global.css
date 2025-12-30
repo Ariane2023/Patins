@@ -33,6 +33,35 @@ body, html {
   width: 100%;
   overflow-x: hidden; /* Corta qualquer coisa que tente sair pela lateral */
   position: relative;
+  & nav {
+    display: flex;
+    gap: 2rem;
+
+    & a {
+      width: fit-content;/*para ficar no conteúdo*/
+      position: relative;
+
+      &:hover::after {
+        opacity: 1;
+        transform: scaleX(1);
+      }
+    }
+    
+    & a::after {
+      content: "";
+      width: 100%;
+      height: 2px;
+      background-color: var(--snitap-sky-mid);
+
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      opacity: 0;
+
+      transform: scaleX(0);
+      transition: transform 200ms linear;
+    }
+  }
 }
 
 h1, h2 {

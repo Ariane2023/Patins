@@ -22,7 +22,7 @@
   </header>
 
   <section class="hero">
-    <div class="patins-container">
+    <div class="patins-container desktop-only">
       <div class="content">
         <img src="./assets/hero/Ellipse.svg" alt="">
         <img src="./assets/hero/patins-image.png" alt="">
@@ -42,17 +42,29 @@
       </h1>
 
       <div class="buttons">
-        <a href="#" class="button buy shadow">
+        <div class="buy button ">
+          <a href="#" class="button shadow">
           <img src="assets/icons/shopping-bag.svg" alt="">
-          COMPRAR AGORA
-        </a>
+          </a>
+          <p>COMPRAR AGORA</p>
+        </div>
+        
         
         <a href="#" class="button play">
           <span class="shadow">
             <img src="./assets/icons/play.svg" alt="">
           </span>
-          VEJA EM AÇÃO
+          <p>VEJA EM AÇÃO</p>
         </a>
+      </div>
+    </div>
+
+    <div class="patins-container mobile-none">
+      <div class="content">
+        <img src="./assets/hero/Ellipse.svg" alt="">
+        <img src="./assets/hero/patins-image.png" alt="">
+        <img src="./assets/hero/stars-1.svg" alt="">
+        <img src="./assets/hero/stars-2.svg" alt="">
       </div>
     </div>
 
@@ -138,7 +150,7 @@
       <img src="./assets/logo.svg">
       Snitap
     </div>
-    <nav class="desktop-only">
+    <nav class="mobile-none">
       <a href="#">Sobre</a>
       <a href="#">Nossas Lojas</a>
       <a href="#">Politica de privacidade</a>
